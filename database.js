@@ -1,5 +1,6 @@
 const BANNERS = {
-  "烈火悬流无尽": { name: "The Reign of Flames Undying", type: "Character", rateUp6: ["Hedone", "Blonney", "Ulu"], version: "3.9" },
+  "湖畔悄悄话": { name: "Lend an Ear to the Pond", type: "Character", rateUp6: ["Narcissus"], version: "3.9" },
+  "烈火悬流无尽": { name: "The Reign of Flames Undying", type: "Character", rateUp6: ["Hedone"], version: "3.9" },
   "碎裂品": { name: "The Shattered Product", type: "Character", rateUp6: ["Aleph"] },
   "明日之础": { name: "The Future's Foundation", type: "Character", rateUp6: ["Cornerstone"] },
   "往昔应我声": { name: "Speak and the Past Will Echo", type: "Character", rateUp6: ["Everecho"] },
@@ -47,6 +48,13 @@ const BANNERS = {
 };
 
 const ACTIVE_BANNERS = [
+  {
+    key:      "湖畔悄悄话",
+    startUTC: "2026-11-26T10:00:00Z",
+    endUTC:   "2026-12-17T09:59:00Z",
+    image:    "static/banners/Lend_an_Ear_to_the_Pond.webp",
+    rateUp:   ["Narcissus", "Avgust", "X"]
+  },
   {
     key:      "永恒折射角",
     startUTC: "2026-11-17T10:00:00Z",
@@ -294,6 +302,7 @@ const ACTIVE_BANNERS = [
 ];
 
 const CHARACTERS = {
+  3157: { name: "Narcissus", rarity: 6 },
   3156: { name: "Hedone", rarity: 6 },
   3149: { name: "The Twins", rarity: 6 },
   3147: { name: "Ms. Stranger", rarity: 6 },
