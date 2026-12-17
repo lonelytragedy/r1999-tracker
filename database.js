@@ -49,6 +49,27 @@ const BANNERS = {
 
 const ACTIVE_BANNERS = [
   {
+    key:      "为什么故事集",
+    startUTC: "2026-12-15T10:00:00Z",
+    endUTC:   "2026-12-29T09:59:00Z",
+    image:    "static/banners/The_Book_of_Whys.webp",
+    rateUp:   ["Flutterpage", "Necrologist", "Satsuki"]
+  },
+  {
+    key:      "湖的馈赠",
+    startUTC: "2026-12-01T10:00:00Z",
+    endUTC:   "2026-12-17T09:59:00Z",
+    image:    "static/banners/Boon_of_the_Water_3.9.webp",
+    rateUp:   ["Ulrich", "Corvus", "Igor", "Marsha", "Barcarola", "Aleph", "Lorentz Butterfly", "Charon", "Recoleta"]
+  },
+  {
+    key:      "现实破译法",
+    startUTC: "2026-12-01T10:00:00Z",
+    endUTC:   "2026-12-15T09:59:00Z",
+    image:    "static/banners/Deciphering_Reality.webp",
+    rateUp:   ["Enigma", "Brimley", "Balloon Party"]
+  },
+  {
     key:      "湖畔悄悄话",
     startUTC: "2026-11-26T10:00:00Z",
     endUTC:   "2026-12-17T09:59:00Z",
