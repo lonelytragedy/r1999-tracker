@@ -1,4 +1,6 @@
 const BANNERS = {
+  "不渝者的领航": { name: "The Unswerving Navigator", type: "Limited", rateUp6: ["Huntsworn Lilya"], version: "4.0" },
+  "存在之火": { name: "To Be and to Burn", type: "Character", rateUp6: ["Drake"], version: "4.0" },
   "湖畔悄悄话": { name: "Lend an Ear to the Pond", type: "Character", rateUp6: ["Narcissus"], version: "3.9" },
   "烈火悬流无尽": { name: "The Reign of Flames Undying", type: "Character", rateUp6: ["Hedone"], version: "3.9" },
   "碎裂品": { name: "The Shattered Product", type: "Character", rateUp6: ["Aleph"] },
@@ -18,7 +20,7 @@ const BANNERS = {
   "鸿羽若有凌云志": { name: "Soaring Aspirations", type: "Character", rateUp6: ["Cheng Heguang"] },
   "幕间蒙太奇": { name: "A Life in Montage", type: "Character", rateUp6: ["Noire"] },
   "赤心如昼明": { name: "Moonbeam Guardian", type: "Limited", rateUp6: ["Liang Yue"] },
-  "湖心追述": { name: "From the Lake's Heart", type: "Water", rateUp6: ["Jiu Niangzi", "Lucy", "Anjo Nala", "Liang Yue"] },
+  "湖心追述": { name: "From the Lake's Heart", type: "Water", rateUp6: ["Jiu Niangzi", "Lucy", "Anjo Nala", "Liang Yue", "Nautika"] },
   "湖的许诺": { name: "Promise of the Water", type: "Water" },
   "神话咫尺之处": { name: "The Myth at Her Fingertips", type: "Limited", rateUp6: ["Nautika"] },
   "故事的新啼": { name: "A Newly Hatched Chapter", type: "Limited", rateUp6: ["Rhiannon"] },
@@ -48,6 +50,37 @@ const BANNERS = {
 };
 
 const ACTIVE_BANNERS = [
+  {
+    key:      "存在之火",
+    startUTC: "2027-01-07T10:00:00Z",
+    endUTC:   "2027-01-28T09:59:00Z",
+    rateUp:   ["Drake", "Loggerhead", "Desert Flannel"]
+  },
+  {
+    key:      "湖心追述",
+    startUTC: "2027-01-01T10:00:00Z",
+    endUTC:   "2027-01-22T09:59:00Z",
+    rateUp:   ["Jiu Niangzi", "Lucy", "Anjo Nala", "Liang Yue", "Nautika"]
+  },
+  {
+    key:      "命运亦需捧场",
+    startUTC: "2026-12-18T10:00:00Z",
+    endUTC:   "2027-01-07T09:59:00Z",
+    image:    "static/banners/On_Fates_Cue.webp",
+    rateUp:   ["Beryl", "Horropedia", "Kanjira"]
+  },
+  {
+    key:      "不渝者的领航",
+    startUTC: "2026-12-17T10:00:00Z",
+    endUTC:   "2027-01-28T09:59:00Z",
+    rateUp:   ["Huntsworn Lilya", "Yenisei", "Baby Blue"]
+  },
+  {
+    key:      "湖的涟漪",
+    startUTC: "2026-12-17T10:00:00Z",
+    endUTC:   "2027-01-28T09:59:00Z",
+    rateUp:   ["37", "Centurion", "Voyager", "Isolde", "J", "Regulus"]
+  },
   {
     key:      "为什么故事集",
     startUTC: "2026-12-15T10:00:00Z",
@@ -323,6 +356,8 @@ const ACTIVE_BANNERS = [
 ];
 
 const CHARACTERS = {
+  3158: { name: "Drake", rarity: 6 },
+  3155: { name: "Huntsworn Lilya", rarity: 6 },
   3157: { name: "Narcissus", rarity: 6 },
   3156: { name: "Hedone", rarity: 6 },
   3149: { name: "The Twins", rarity: 6 },
@@ -427,6 +462,7 @@ const CHARACTERS = {
   3011: { name: "Sweetheart", rarity: 5 },
   3010: { name: "X", rarity: 5 },
 
+  3163: { name: "Glyndŵr", rarity: 4 },
   3138: { name: "Reed", rarity: 4 },
   3136: { name: "Lady by the Lake", rarity: 4 },
   3101: { name: "White Rum", rarity: 4 },
@@ -479,3 +515,4 @@ function getChar(id) {
 
 const _charByName = Object.values(CHARACTERS).reduce((m, c) => (m[c.name] = c, m), {});
 function getCharByName(name) { return _charByName[name] || null; }
+
