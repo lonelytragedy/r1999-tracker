@@ -73,6 +73,7 @@ const ACTIVE_BANNERS = [
     key:      "不渝者的领航",
     startUTC: "2026-12-17T10:00:00Z",
     endUTC:   "2027-01-28T09:59:00Z",
+    image:    "static/banners/The_Unswerving_Navigator.webp",
     rateUp:   ["Huntsworn Lilya", "Yenisei", "Baby Blue"]
   },
   {
