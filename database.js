@@ -80,6 +80,7 @@ const ACTIVE_BANNERS = [
     key:      "湖的涟漪",
     startUTC: "2026-12-17T10:00:00Z",
     endUTC:   "2027-01-28T09:59:00Z",
+    image:    "static/banners/Ripples_on_the_Water_4.0.webp",
     rateUp:   ["37", "Centurion", "Voyager", "Isolde", "J", "Regulus"]
   },
   {
