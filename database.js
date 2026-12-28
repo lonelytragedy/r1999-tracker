@@ -54,12 +54,14 @@ const ACTIVE_BANNERS = [
     key:      "存在之火",
     startUTC: "2027-01-07T10:00:00Z",
     endUTC:   "2027-01-28T09:59:00Z",
+    image:    "static/banners/To_Be_and_to_Burn.webp",
     rateUp:   ["Drake", "Loggerhead", "Desert Flannel"]
   },
   {
     key:      "湖心追述",
     startUTC: "2027-01-01T10:00:00Z",
     endUTC:   "2027-01-22T09:59:00Z",
+    image:    "static/banners/From_the_Lakes_Heart_3.7.webp",
     rateUp:   ["Jiu Niangzi", "Lucy", "Anjo Nala", "Liang Yue", "Nautika"]
   },
   {
