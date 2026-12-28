@@ -63,6 +63,13 @@ const ACTIVE_BANNERS = [
     rateUp:   ["Jiu Niangzi", "Lucy", "Anjo Nala", "Liang Yue", "Nautika"]
   },
   {
+    key:      "零重力漫游",
+    startUTC: "2026-12-29T10:00:00Z",
+    endUTC:   "2027-01-12T09:59:00Z",
+    image:    "static/banners/Wirewalking_in_Zero_Gravity.webp",
+    rateUp:   ["Kiperina", "Barbara", "Tennant"]
+  },
+  {
     key:      "命运亦需捧场",
     startUTC: "2026-12-18T10:00:00Z",
     endUTC:   "2027-01-07T09:59:00Z",
